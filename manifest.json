@@ -1,0 +1,12 @@
+{
+  "id": "fee-alerts",
+  "name": "Polymarket 手續費提醒",
+  "version": "0.1.0",
+  "apiVersion": 2,
+  "main": "main.js",
+  "permissions": ["openUrl:https://scoutbot.fun"],
+  "contributes": {
+    "panes": [{ "id": "guide", "title": "手續費提醒", "kind": "view" }],
+    "toolbar": [{ "id": "open", "title": "打開 Polymarket 手續費提醒安裝頁", "icon": "bell" }]
+  }
+}
