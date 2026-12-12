@@ -1,7 +1,7 @@
 {
   "id": "fee-alerts",
   "name": "Polymarket 手續費提醒",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "apiVersion": 2,
   "main": "main.js",
   "permissions": ["openUrl:https://scoutbot.fun"],
